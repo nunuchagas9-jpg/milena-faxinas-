@@ -1,387 +1,375 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8e8ef">
+  <meta name="theme-color" content="#ec4899">
   <meta name="description" content="Milena Faxinas — limpeza residencial e comercial em Divinópolis, MG. Agende pelo WhatsApp.">
   <title>Milena Faxinas | Limpeza com carinho e capricho</title>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --pink: #d9789d;
-      --pink-dark: #ad4e76;
-      --pale: #fff5f8;
-      --ink: #34252c;
-      --muted: #796a71;
-      --line: #efdce4;
+      --pink: #ec4899;
+      --pink-dark: #be185d;
+      --pink-deep: #9d174d;
+      --pale: #fff0f6;
+      --pale-strong: #fce7f3;
+      --ink: #3b1830;
+      --muted: #806477;
+      --line: #f4c5dc;
+      --white: #ffffff;
     }
-
     * { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
-
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #fff;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #fff9fc;
       color: var(--ink);
       line-height: 1.6;
     }
-
     .top {
-      background: var(--pale);
+      background: linear-gradient(135deg, #fce7f3, #fff0f6 55%, #fbcfe8);
       border-bottom: 1px solid var(--line);
     }
-
     .wrap {
       width: min(1080px, 92%);
       margin: auto;
     }
-
     header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 20px 0;
+      padding: 22px 0;
       gap: 16px;
     }
-
     .brand {
-      font-family: "Brush Script MT", "Segoe Script", cursive;
-      font-size: clamp(30px, 5vw, 43px);
-      color: var(--pink-dark);
-      font-weight: 600;
-      line-height: 1;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: clamp(25px, 4vw, 34px);
+      color: var(--pink-deep);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      line-height: 1.15;
+      text-decoration: none;
     }
-
     nav {
       display: flex;
       gap: 22px;
       flex-wrap: wrap;
     }
-
     nav a {
       color: var(--ink);
       text-decoration: none;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
+      transition: color .2s;
     }
-
+    nav a:hover { color: var(--pink-dark); }
     .hero {
       display: grid;
       grid-template-columns: 1.2fr .8fr;
       gap: 35px;
       align-items: center;
-      padding: 62px 0 70px;
+      padding: 65px 0 75px;
     }
-
     .eyebrow {
       color: var(--pink-dark);
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 2px;
       text-transform: uppercase;
       font-size: 12px;
     }
-
     h1 {
-      font-size: clamp(34px, 5vw, 54px);
-      line-height: 1.1;
+      font-size: clamp(35px, 5vw, 55px);
+      line-height: 1.12;
       margin: 12px 0 18px;
-      letter-spacing: -1.5px;
+      letter-spacing: -2px;
+      font-weight: 800;
     }
-
     .hero p {
       color: var(--muted);
-      font-size: 18px;
+      font-size: 16px;
       max-width: 590px;
     }
-
     .actions {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
-      margin-top: 26px;
+      margin-top: 27px;
     }
-
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       border: 0;
-      border-radius: 999px;
-      padding: 13px 22px;
-      font-weight: 700;
+      border-radius: 12px;
+      padding: 14px 22px;
+      font-weight: 800;
       text-decoration: none;
       cursor: pointer;
-      font-size: 15px;
+      font-family: inherit;
+      font-size: 14px;
+      transition: transform .2s, background .2s;
     }
-
+    .btn:hover {
+      transform: translateY(-2px);
+    }
     .primary {
       background: var(--pink);
       color: white;
+      box-shadow: 0 7px 18px #ec489944;
     }
-
+    .primary:hover { background: var(--pink-dark); }
     .secondary {
       background: white;
       color: var(--pink-dark);
-      border: 1px solid var(--line);
+      border: 1px solid var(--pink);
     }
-
     .hero-card {
       background: white;
-      border: 1px solid var(--line);
+      border: 2px solid var(--pale-strong);
       border-radius: 24px;
-      padding: 28px;
-      box-shadow: 0 15px 45px #8d496414;
+      padding: 30px;
+      box-shadow: 0 15px 40px #be185d18;
     }
-
-    .heart { font-size: 38px; }
-
+    .heart {
+      font-size: 42px;
+      color: var(--pink);
+    }
     .hero-card h2 {
       font-size: 22px;
       margin: 8px 0;
+      font-weight: 800;
     }
-
     .hero-card p {
-      font-size: 15px;
+      font-size: 14px;
       margin: 0;
     }
-
-    section { padding: 62px 0; }
-
+    section { padding: 65px 0; }
     .section-head {
       text-align: center;
       max-width: 650px;
-      margin: 0 auto 32px;
+      margin: 0 auto 35px;
     }
-
     .section-head h2 {
-      font-size: 32px;
-      margin: 5px 0 8px;
+      font-size: 31px;
+      margin: 7px 0;
+      font-weight: 800;
+      letter-spacing: -1px;
     }
-
     .section-head p {
       color: var(--muted);
       margin: 0;
+      font-size: 14px;
     }
-
     .services {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
+      gap: 16px;
     }
-
     .service {
       border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 22px;
-      background: #fff;
+      padding: 25px 18px;
+      background: white;
       text-align: center;
+      transition: transform .2s, box-shadow .2s;
     }
-
-    .service .ico { font-size: 28px; }
-
+    .service:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 25px #be185d18;
+    }
+    .service .ico {
+      font-size: 30px;
+      color: var(--pink);
+    }
     .service h3 {
       margin: 9px 0 4px;
-      font-size: 17px;
+      font-size: 16px;
+      font-weight: 800;
     }
-
     .service p {
       margin: 0;
       color: var(--muted);
-      font-size: 14px;
+      font-size: 13px;
     }
-
-    .soft { background: var(--pale); }
-
+    .soft {
+      background: linear-gradient(135deg, #fce7f3, #fff0f6);
+    }
     .info-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
+      gap: 17px;
     }
-
     .info {
-      background: #fff;
+      background: white;
       border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 22px;
+      padding: 24px;
+      box-shadow: 0 7px 20px #be185d0b;
     }
-
     .info h3 {
-      margin: 0 0 7px;
-      font-size: 17px;
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--pink-dark);
     }
-
     .info p {
       margin: 0;
       color: var(--muted);
-      font-size: 14px;
+      font-size: 13px;
     }
-
     .booking {
       display: grid;
       grid-template-columns: .8fr 1.2fr;
-      gap: 32px;
+      gap: 30px;
       align-items: start;
     }
-
     .booking-aside {
-      background: var(--pale);
+      background: linear-gradient(145deg, #ec4899, #be185d);
+      color: white;
       border-radius: 22px;
-      padding: 27px;
+      padding: 29px;
+      box-shadow: 0 12px 30px #be185d25;
     }
-
+    .booking-aside .eyebrow { color: #ffe4f0; }
     .booking-aside h2 {
-      font-size: 29px;
-      line-height: 1.15;
-      margin: 8px 0 12px;
+      font-size: 28px;
+      line-height: 1.2;
+      margin: 9px 0 13px;
+      font-weight: 800;
     }
-
-    .booking-aside p { color: var(--muted); }
-
+    .booking-aside p {
+      color: #fff0f6;
+      font-size: 13px;
+    }
     .form-card {
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: 26px;
-      box-shadow: 0 12px 35px #8d49640d;
+      padding: 27px;
+      background: white;
+      box-shadow: 0 12px 35px #be185d10;
     }
-
     form {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 15px;
     }
-
     .field {
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-
     .field.full { grid-column: 1 / -1; }
-
     label {
-      font-size: 13px;
-      font-weight: 700;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
     }
-
     input, select, textarea {
       width: 100%;
       padding: 12px 13px;
-      border: 1px solid #e5d3dc;
-      border-radius: 11px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
       font: inherit;
+      font-size: 13px;
       color: var(--ink);
-      background: #fff;
+      background: #fffafd;
+      outline: none;
     }
-
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--pink);
+      box-shadow: 0 0 0 3px #ec48991a;
+    }
     textarea {
       min-height: 90px;
       resize: vertical;
     }
-
     fieldset {
       border: 1px solid var(--line);
       border-radius: 13px;
-      padding: 13px;
+      padding: 14px;
       grid-column: 1 / -1;
     }
-
     legend {
-      font-weight: 700;
-      font-size: 13px;
+      font-weight: 800;
+      font-size: 12px;
       padding: 0 5px;
+      color: var(--pink-dark);
     }
-
     .checks {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 9px;
+      gap: 10px;
     }
-
     .checks label {
       font-weight: 500;
       display: flex;
       align-items: center;
       gap: 8px;
     }
-
     .checks input {
       width: auto;
       accent-color: var(--pink);
     }
-
     .submit {
       grid-column: 1 / -1;
       width: 100%;
       margin-top: 3px;
     }
-
     .notice {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--muted);
       grid-column: 1 / -1;
       margin: 0;
     }
-
     footer {
-      background: #382a31;
-      color: #fff;
-      padding: 30px 0;
+      background: #9d174d;
+      color: white;
+      padding: 35px 0;
       text-align: center;
     }
-
+    footer .brand {
+      color: white;
+      font-size: 29px;
+    }
     footer p {
       margin: 5px;
-      color: #f2dfe7;
-      font-size: 14px;
+      color: #ffe4f0;
+      font-size: 13px;
     }
-
+    footer a { color: white; }
     @media (max-width: 760px) {
       header {
         align-items: flex-start;
         flex-direction: column;
       }
-
       nav { gap: 13px; }
-
       .hero, .booking {
         grid-template-columns: 1fr;
       }
-
       .hero { padding: 45px 0; }
-
       .services { grid-template-columns: 1fr 1fr; }
-
       .info-grid { grid-template-columns: 1fr; }
-
       section { padding: 48px 0; }
     }
-
     @media (max-width: 420px) {
       form { grid-template-columns: 1fr; }
-
       .field.full, .submit, .notice {
         grid-column: 1;
       }
-
       .checks { grid-template-columns: 1fr; }
-
       .form-card { padding: 18px; }
     }
   </style>
 </head>
-
 <body>
-
   <div class="top">
     <div class="wrap">
-
       <header>
-        <a class="brand" href="#inicio">Milena Faxinas</a>
-
+        <a class="brand" href="#inicio">MILENA FAXINAS</a>
         <nav>
           <a href="#servicos">Serviços</a>
           <a href="#sobre">Como funciona</a>
@@ -389,22 +377,16 @@
           <a href="#contato">Contato</a>
         </nav>
       </header>
-
       <main id="inicio" class="hero">
-
         <div>
           <div class="eyebrow">Divinópolis · MG</div>
-
           <h1>Seu espaço limpo, leve e aconchegante.</h1>
-
           <p>
             Limpeza feita com cuidado, atenção aos detalhes e capricho.
             Agende sua faxina de forma simples pelo WhatsApp.
           </p>
-
           <div class="actions">
             <a class="btn primary" href="#agendar">Solicitar agendamento</a>
-
             <a class="btn secondary"
                href="https://wa.me/5537999241327"
                target="_blank"
@@ -413,7 +395,6 @@
             </a>
           </div>
         </div>
-
         <aside class="hero-card">
           <div class="heart">♡</div>
           <h2>Um cuidado especial com seu ambiente</h2>
@@ -422,53 +403,42 @@
             Os agendamentos são confirmados diretamente pelo WhatsApp.
           </p>
         </aside>
-
       </main>
     </div>
   </div>
-
   <section id="servicos">
     <div class="wrap">
-
       <div class="section-head">
         <div class="eyebrow">O que fazemos</div>
         <h2>Serviços de limpeza</h2>
         <p>Atendimento para diferentes tipos de ambientes.</p>
       </div>
-
       <div class="services">
-
         <article class="service">
           <div class="ico">⌂</div>
           <h3>Casas</h3>
           <p>Limpeza e organização dos ambientes.</p>
         </article>
-
         <article class="service">
           <div class="ico">▤</div>
           <h3>Apartamentos</h3>
           <p>Cuidados para deixar tudo limpinho.</p>
         </article>
-
         <article class="service">
           <div class="ico">▦</div>
           <h3>Escritórios</h3>
           <p>Mais cuidado para seu espaço de trabalho.</p>
         </article>
-
         <article class="service">
           <div class="ico">✧</div>
           <h3>Limpeza geral</h3>
           <p>Serviço conforme as necessidades do local.</p>
         </article>
-
       </div>
     </div>
   </section>
-
   <section id="sobre" class="soft">
     <div class="wrap">
-
       <div class="section-head">
         <div class="eyebrow">Praticidade e transparência</div>
         <h2>Como funciona</h2>
@@ -477,86 +447,68 @@
           para confirmar o melhor dia.
         </p>
       </div>
-
       <div class="info-grid">
-
         <article class="info">
           <h3>① Escolha o serviço</h3>
           <p>
             Informe o tipo de imóvel, os cômodos e os serviços extras desejados.
           </p>
         </article>
-
         <article class="info">
           <h3>② Combine o dia</h3>
           <p>
             O pedido é enviado pelo WhatsApp. A data só fica reservada após confirmação.
           </p>
         </article>
-
         <article class="info">
           <h3>③ Produtos de limpeza</h3>
           <p>
             O cliente disponibiliza os produtos, equipamentos e panos necessários.
           </p>
         </article>
-
       </div>
     </div>
   </section>
-
   <section id="agendar">
     <div class="wrap booking">
-
       <div class="booking-aside">
         <div class="eyebrow">Vamos conversar?</div>
-
         <h2>Solicite seu agendamento</h2>
-
         <p>
           Preencha as informações ao lado. Ao enviar, o WhatsApp será
           aberto com sua solicitação pronta para encaminhar.
         </p>
-
         <p>
           <strong>Atendimento:</strong><br>
           Segunda a sábado · 7h às 17h
         </p>
-
         <p>
           <strong>Duração estimada:</strong><br>
           Em média, 3 a 4 horas, conforme o tamanho e as condições do imóvel.
         </p>
-
         <p>
           <strong>Importante:</strong><br>
           É realizado um agendamento por dia. A disponibilidade será
           confirmada diretamente pelo WhatsApp.
         </p>
       </div>
-
       <div class="form-card">
-
         <form id="bookingForm">
-
           <div class="field">
             <label for="name">Seu nome *</label>
             <input id="name" name="name" autocomplete="name"
                    required placeholder="Nome completo">
           </div>
-
           <div class="field">
             <label for="phone">Telefone *</label>
             <input id="phone" name="phone" type="tel"
                    autocomplete="tel" required
                    placeholder="(37) 99999-9999">
           </div>
-
           <div class="field">
             <label for="date">Data desejada *</label>
             <input id="date" name="date" type="date" required>
           </div>
-
           <div class="field">
             <label for="property">Tipo de imóvel *</label>
             <select id="property" name="property" required>
@@ -567,40 +519,33 @@
               <option>Outro</option>
             </select>
           </div>
-
           <div class="field">
             <label for="bedrooms">Quartos</label>
             <input id="bedrooms" name="bedrooms"
                    type="number" min="0" placeholder="Quantidade">
           </div>
-
           <div class="field">
             <label for="bathrooms">Banheiros</label>
             <input id="bathrooms" name="bathrooms"
                    type="number" min="0" placeholder="Quantidade">
           </div>
-
           <div class="field">
             <label for="living">Salas</label>
             <input id="living" name="living"
                    type="number" min="0" placeholder="Quantidade">
           </div>
-
           <div class="field">
             <label for="kitchens">Cozinhas</label>
             <input id="kitchens" name="kitchens"
                    type="number" min="0" placeholder="Quantidade">
           </div>
-
           <div class="field full">
             <label for="otherRooms">Outros cômodos ou espaços</label>
             <input id="otherRooms" name="otherRooms"
                    placeholder="Ex.: varanda, área de serviço, garagem">
           </div>
-
           <fieldset>
             <legend>Serviços extras desejados</legend>
-
             <div class="checks">
               <label><input type="checkbox" name="extras" value="Janelas por dentro"> Janelas por dentro</label>
               <label><input type="checkbox" name="extras" value="Janelas por fora"> Janelas por fora</label>
@@ -610,92 +555,63 @@
               <label><input type="checkbox" name="extras" value="Limpeza pesada"> Limpeza pesada</label>
             </div>
           </fieldset>
-
           <div class="field full">
             <label for="notes">Observações e outros detalhes</label>
             <textarea id="notes" name="notes"
                       placeholder="Conte se há algo específico que precisamos saber."></textarea>
           </div>
-
           <p class="notice">
             * Campos obrigatórios. O envio é uma solicitação,
             não uma confirmação automática da data.
           </p>
-
           <button class="btn primary submit" type="submit">
             Enviar solicitação pelo WhatsApp
           </button>
-
         </form>
       </div>
     </div>
   </section>
-
   <footer id="contato">
     <div class="wrap">
-
-      <div class="brand" style="color:#f2b7ce">
-        Milena Faxinas
-      </div>
-
+      <div class="brand">MILENA FAXINAS</div>
       <p>Divinópolis – MG</p>
       <p>Segunda a sábado · 7h às 17h</p>
-
       <p>
-        <a style="color:#fff"
-           href="https://wa.me/5537999241327"
+        <a href="https://wa.me/5537999241327"
            target="_blank"
            rel="noopener">
           WhatsApp: (37) 99924-1327
         </a>
       </p>
-
       <p>Limpeza com cuidado e capricho.</p>
-
     </div>
   </footer>
-
   <script>
     const form = document.getElementById('bookingForm');
     const dateInput = document.getElementById('date');
-
     const WHATSAPP = '5537999241327';
-
-    // Impede selecionar datas anteriores a hoje.
     const today = new Date();
-
     const localDate = new Date(
       today.getTime() - today.getTimezoneOffset() * 60000
     ).toISOString().slice(0, 10);
-
     dateInput.min = localDate;
-
-    // Não permite agendamento aos domingos.
     dateInput.addEventListener('change', function () {
       if (!dateInput.value) return;
-
       const chosen = new Date(dateInput.value + 'T12:00:00');
-
       if (chosen.getDay() === 0) {
         alert('Os atendimentos são de segunda a sábado. Escolha outro dia, por favor.');
         dateInput.value = '';
       }
     });
-
-    // Envia a solicitação para o WhatsApp.
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-
       if (!form.reportValidity()) return;
-
       if (!dateInput.value) {
         alert('Por favor, escolha a data desejada.');
         return;
       }
-
       const data = new FormData(form);
       const extras = data.getAll('extras');
-
       const message = [
         '*SOLICITAÇÃO DE AGENDAMENTO — MILENA FAXINAS*',
         '',
@@ -713,14 +629,10 @@
         '',
         'Gostaria de consultar a disponibilidade. Aguardo a confirmação do agendamento.'
       ].join('\n');
-
       const whatsappUrl =
         'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(message);
-
-      // Abre o WhatsApp na mesma aba para evitar bloqueio de pop-up.
       window.location.assign(whatsappUrl);
     });
   </script>
-
 </body>
 </html>
